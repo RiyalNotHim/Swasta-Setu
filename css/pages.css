@@ -1,0 +1,694 @@
+/* Home Page Styles */
+.home-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    position: relative;
+}
+
+.home-corner-container {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.home-corner-btn {
+    background-color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: #111827;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+.home-corner-btn:hover {
+    background-color: #f9fafb;
+    transform: translateY(-1px);
+}
+
+.home-emergency-btn {
+    background-color: #ef4444;
+    color: white;
+    font-weight: 700;
+}
+
+.home-emergency-btn:hover {
+    background-color: #dc2626;
+}
+
+.home-center-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.home-logo-wrapper {
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 16px;
+}
+
+.home-logo {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+}
+
+.home-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.home-get-started-btn {
+    background-color: #10b981;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+.home-get-started-btn:hover {
+    background-color: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Menu Page Styles */
+.menu-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+}
+
+.menu-header {
+    background: linear-gradient(135deg, #2f6f96 0%, #1e5a7a 100%);
+    padding: 28px 20px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-app-name {
+    color: white;
+    font-size: 22px;
+    font-weight: 900;
+    margin: 0;
+}
+
+.menu-tagline {
+    color: #e0f2fe;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0;
+    margin-top: 4px;
+}
+
+.menu-body {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    padding: 16px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Symptoms Page Styles */
+.symptoms-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+}
+
+.symptoms-header {
+    background: linear-gradient(135deg, #2f6f96 0%, #1e5a7a 100%);
+    padding: 28px 20px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.symptoms-header-title {
+    color: white;
+    font-size: 18px;
+    font-weight: 900;
+    text-align: center;
+    flex: 1;
+}
+
+.symptoms-body {
+    flex: 1;
+    padding: 20px;
+    padding-bottom: 40px;
+}
+
+.symptoms-hindi-heading {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1f2937;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.symptoms-input-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.symptoms-input {
+    background-color: #f3f4f6;
+    border-radius: 8px;
+    min-height: 80px;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 12px;
+    border: none;
+    width: 100%;
+    resize: vertical;
+}
+
+.symptoms-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #10b981;
+}
+
+.symptoms-check-btn {
+    background-color: #2f6f96;
+    color: white;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.symptoms-check-btn:hover {
+    background-color: #1e5a7a;
+}
+
+.symptoms-loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.symptoms-loading-text {
+    margin-top: 8px;
+    color: #4b5563;
+    font-size: 16px;
+}
+
+.symptoms-result-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 16px;
+    margin-top: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.symptoms-result-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1f2937;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.symptoms-result-line {
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.symptoms-result-label {
+    font-weight: bold;
+    color: #1f2937;
+}
+
+/* Records Page Styles */
+.records-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f3f4f6;
+}
+
+.records-header {
+    background-color: #3b82f6;
+    padding: 20px;
+    padding-top: 40px;
+    text-align: center;
+}
+
+.records-header-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+.records-header-subtitle {
+    font-size: 14px;
+    color: white;
+    opacity: 0.9;
+    margin: 0;
+    margin-top: 4px;
+}
+
+.records-content {
+    flex: 1;
+    padding: 20px;
+}
+
+.records-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1f2937;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.records-subtitle {
+    font-size: 16px;
+    color: #6b7280;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.records-empty-text {
+    text-align: center;
+    font-size: 16px;
+    color: #9ca3af;
+    margin-top: 40px;
+}
+
+/* Medicine Page Styles */
+.medicine-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f3f4f6;
+}
+
+.medicine-header {
+    background-color: #10b981;
+    padding: 20px;
+    padding-top: 40px;
+    text-align: center;
+}
+
+.medicine-header-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+.medicine-header-subtitle {
+    font-size: 14px;
+    color: white;
+    opacity: 0.9;
+    margin: 0;
+    margin-top: 4px;
+}
+
+.medicine-content {
+    flex: 1;
+    padding: 20px;
+}
+
+.medicine-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1f2937;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.medicine-subtitle {
+    font-size: 16px;
+    color: #6b7280;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.medicine-empty-text {
+    text-align: center;
+    font-size: 16px;
+    color: #9ca3af;
+    margin-top: 40px;
+}
+
+/* Consultations Page Styles */
+.consultations-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+}
+
+.consultations-header {
+    background: linear-gradient(135deg, #2f6f96 0%, #1e5a7a 100%);
+    padding: 28px 20px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.consultations-header-title {
+    color: white;
+    font-size: 18px;
+    font-weight: 900;
+    text-align: center;
+    flex: 1;
+}
+
+.consultations-body {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.consultations-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1f2937;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.consultations-subtitle {
+    font-size: 16px;
+    color: #6b7280;
+    margin-bottom: 32px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.consultations-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    width: 100%;
+}
+
+.consultations-feature {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+}
+
+.consultations-feature-icon {
+    font-size: 48px;
+    color: #2f6f96;
+    margin-bottom: 16px;
+}
+
+.consultations-feature-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.consultations-feature-description {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+/* Maternal Page Styles */
+.maternal-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+}
+
+.maternal-header {
+    background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+    padding: 28px 20px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.maternal-header-title {
+    color: white;
+    font-size: 18px;
+    font-weight: 900;
+    text-align: center;
+    flex: 1;
+}
+
+.maternal-body {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.maternal-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1f2937;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.maternal-subtitle {
+    font-size: 16px;
+    color: #6b7280;
+    margin-bottom: 32px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.maternal-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    width: 100%;
+}
+
+.maternal-feature {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+}
+
+.maternal-feature-icon {
+    font-size: 48px;
+    color: #ec4899;
+    margin-bottom: 16px;
+}
+
+.maternal-feature-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.maternal-feature-description {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+/* Menstrual Page Styles */
+.menstrual-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+
+.menstrual-header {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    padding: 28px 20px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menstrual-header-title {
+    color: white;
+    font-size: 18px;
+    font-weight: 900;
+    text-align: center;
+    flex: 1;
+}
+
+.menstrual-body {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.menstrual-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1f2937;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.menstrual-subtitle {
+    font-size: 16px;
+    color: #6b7280;
+    margin-bottom: 32px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.menstrual-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    width: 100%;
+}
+
+.menstrual-feature {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+}
+
+.menstrual-feature-icon {
+    font-size: 48px;
+    color: #f59e0b;
+    margin-bottom: 16px;
+}
+
+.menstrual-feature-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.menstrual-feature-description {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .home-logo-wrapper {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .home-logo {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .home-title {
+        font-size: 24px;
+    }
+    
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 12px;
+    }
+    
+    .symptoms-hindi-heading {
+        font-size: 20px;
+    }
+    
+    .consultations-features,
+    .maternal-features,
+    .menstrual-features {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .home-corner-container {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .home-corner-btn {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}
